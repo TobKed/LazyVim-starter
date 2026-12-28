@@ -27,6 +27,10 @@ return {
         path = "~/code/NOTION",
       },
     },
+    -- Enter cycles through these states, see obsidian-cheatsheet.md
+    checkbox = {
+      order = { " ", "~", "!", ">", "x", "-" },
+    },
     -- UI settings for checkboxes
     ui = {
       enable = false, -- Disable obsidian.nvim UI to avoid conflicts with render-markdown.nvim

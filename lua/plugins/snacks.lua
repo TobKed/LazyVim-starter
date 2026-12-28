@@ -26,6 +26,10 @@ return {
             hidden = true, -- Also search in hidden files
             ignored = true,
           },
+          explorer = {
+            hidden = true,
+            ignored = true,
+          },
         },
       },
     },
