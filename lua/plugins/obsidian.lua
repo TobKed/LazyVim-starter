@@ -17,6 +17,7 @@ return {
   -- @module 'obsidian'
   -- @type obsidian.config
   opts = {
+    legacy_commands = false, -- Use `:Obsidian today`, not `:ObsidianToday`
     workspaces = {
       {
         name = "NOTES",
